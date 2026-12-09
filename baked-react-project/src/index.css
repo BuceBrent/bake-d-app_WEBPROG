@@ -1,0 +1,27 @@
+@import "tailwindcss";
+
+@theme {
+  --color-cream: #fff8ef;
+  --color-brown: #50372d;
+  --color-caramel: #bd8654;
+  --color-sand: #ead8c5;
+  --color-tan: #f3e8dc;
+  --font-sans: "DM Sans", sans-serif;
+  --font-display: "Playfair Display", serif;
+}
+
+html { scroll-behavior: smooth; scroll-padding-top: 80px; }
+body { margin: 0; font-family: var(--font-sans); background: var(--color-cream); color: var(--color-brown); }
+h1, h2, h3, h4, h5 { font-family: var(--font-display); font-weight: 700; }
+button { cursor: pointer; font: inherit; }
+
+@layer components {
+  .wrap { @apply mx-auto w-full max-w-[1320px] px-4; }
+  .section-pad { @apply py-[60px] md:py-[85px]; }
+  .label { @apply text-[10px] min-[481px]:text-xs font-bold tracking-[2px] min-[481px]:tracking-[3px] text-caramel; }
+  .heading { @apply mb-[45px] text-center; }
+  .heading h2, .big-h2 { @apply mt-3 mb-[15px] text-[30px] md:text-[38px]; }
+  .btn-main { @apply inline-block rounded-[30px] border border-brown bg-brown px-[25px] py-3 font-semibold text-white transition duration-300 hover:-translate-y-0.5 hover:border-caramel hover:bg-caramel; }
+  .btn-outline { @apply rounded-[25px] border border-brown px-[15px] py-2 text-[13px] text-brown transition hover:bg-brown hover:text-white; }
+  .price { @apply font-bold text-caramel; }
+}
