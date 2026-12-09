@@ -25,7 +25,7 @@ export default function ProductModal({ product, onClose, onInquire }) {
         </div>
         <div className="flex justify-end gap-2 border-t border-black/10 p-3">
           <button className="btn-outline" onClick={onClose}>Close</button>
-          <button className="btn-main !px-4 !py-2" onClick={() => onInquire(product)}>Inquire Now</button>
+          <button className="btn-main !px-4 !py-2" onClick={() => onInquire(product)}>Inquire Now!</button>
         </div>
       </section>
     </div>

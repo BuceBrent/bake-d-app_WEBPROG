@@ -3,7 +3,7 @@ import { useState } from 'react'
 const faqs = [
   ['How can I place an order?', 'You can submit an inquiry using our website form.'],
   ['Do you accept custom orders?', 'Please contact us to ask about customized orders.'],
-  ['How can I contact the business?', 'You can reach us through our social media page.'],
+  ['How can I contact the business?', 'You can reach us through our social media pages.'],
 ]
 
 export default function FAQ() {
