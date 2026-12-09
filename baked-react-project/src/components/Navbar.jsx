@@ -22,7 +22,7 @@ export default function Navbar() {
             </li>
           ))}
           <li className="mt-2 lg:ml-4 lg:mt-0">
-            <a href="#order" onClick={() => setOpen(false)} className="btn-main">Order Now</a>
+            <a href="#order" onClick={() => setOpen(false)} className="btn-main">Order Now!</a>
           </li>
         </ul>
       </div>

@@ -47,7 +47,7 @@ export default function OrderForm({ prefill }) {
         <div className="heading">
           <span className="label">LET'S MAKE IT SPECIAL</span>
           <h2>Place an Inquiry</h2>
-          <p>Tell us what you're craving or what you'd like to order.</p>
+          <p>Tell us what you're craving or what you'd like to eat!</p>
         </div>
         <div className="mx-auto max-w-[750px] rounded-[15px] bg-white p-[22px] shadow-[0_5px_25px_rgba(80,55,45,0.07)] md:p-[35px]">
           <form onSubmit={submit} noValidate className="grid gap-4 md:grid-cols-2">

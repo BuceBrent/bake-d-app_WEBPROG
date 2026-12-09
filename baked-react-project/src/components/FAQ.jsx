@@ -13,7 +13,7 @@ export default function FAQ() {
     <section id="faq" className="section-pad">
       <div className="wrap">
         <div className="heading">
-          <span className="label">NEED HELP?</span>
+          <span className="label">NEED HELP? DONT WORRY!</span>
           <h2>Frequently Asked Questions</h2>
         </div>
         <div className="mx-auto max-w-[800px]">
